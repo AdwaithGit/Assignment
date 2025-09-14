@@ -138,8 +138,8 @@ body {
 
 
 .cont-text {
-    background-image: linear-gradient(to right bottom, #f1ec68,
-            #c47f89);
+    background-image: linear-gradient(to right bottom, #ebe531,
+            #d39da5);
 }
 
 
@@ -214,7 +214,7 @@ body {
 
 .container-two {
     height: 450px;
-    background-image: linear-gradient(to left top,rgb(229, 130, 147),rgb(239, 208, 117)
+    background-image: linear-gradient(to left top,rgb(241, 180, 194),rgb(232, 232, 86)
     );
     margin-top: 10px;
     display: flex;
