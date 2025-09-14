@@ -89,6 +89,17 @@ body {
     }
 }
 
+@media(min-width:1440px){
+    .nav-links {
+            gap: 50px;
+
+            a {
+                font-size: 20px;
+                letter-spacing: 1px;
+
+            }
+        }
+}
 /*-------------------------------------------------------------- */
 
 .container {
@@ -223,6 +234,39 @@ body {
     .cont-img{
         height: 700px;
     }
+}
+
+@media(min-width :1441px){
+    .container {
+            height: 900px;
+        }
+
+        .cont-text {
+            height: 900px;
+            padding: 180px 100px 100px 100px;
+
+            h1 {
+                font-size: 60px;
+                letter-spacing: 20px;
+            }
+
+            p {
+                font-size: 28px;
+                line-height: 55px;
+                letter-spacing: 2px;
+            }
+
+            button {
+                height: 54px;
+                width: 280px;
+                font-size: 22px;
+            }
+
+        }
+
+        .cont-img {
+            height: 900px;
+        }
 }
 
 
