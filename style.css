@@ -206,7 +206,7 @@ body {
     }
 }
 
-@media(min-width :1025px){
+@media(min-width :1025px) and (max-width:1440px){
     .container{
         height: 700px;
     }
@@ -238,26 +238,26 @@ body {
 
 @media(min-width :1441px){
     .container {
-            height: 880px;
+            height: 820px;
         }
 
         .cont-text {
-            height: 900px;
+            height: 820px;
             padding: 180px 90px 90px 90px;
 
             h1 {
-                font-size: 50px;
-                letter-spacing: 16px;
+                font-size: 45px;
+                letter-spacing: 12px;
             }
 
             p {
-                font-size: 24px;
-                line-height: 50px;
+                font-size: 20px;
+                line-height: 45px;
                 letter-spacing: 2px;
             }
 
             button {
-                height: 54px;
+                height: 50px;
                 width: 280px;
                 font-size: 22px;
             }
@@ -265,7 +265,7 @@ body {
         }
 
         .cont-img {
-            height: 900px;
+            height: 820px;
         }
 }
 
