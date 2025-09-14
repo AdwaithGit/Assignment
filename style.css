@@ -206,7 +206,7 @@ body {
     }
 }
 
-@media(min-width :1025px) and (max-width:1440px){
+@media(min-width :1025px){
     .container{
         height: 700px;
     }
@@ -236,7 +236,7 @@ body {
     }
 }
 
-@media(min-width :1441px){
+/* @media(min-width :1441px){
     .container {
             height: 820px;
         }
@@ -267,7 +267,7 @@ body {
         .cont-img {
             height: 820px;
         }
-}
+} */
 
 
 /* ---------------------------------------------------------------------- */
