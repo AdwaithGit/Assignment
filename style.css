@@ -201,7 +201,23 @@ body {
     }
     .cont-text{
         height: 700px;
-        padding: 130px 60px 60px 60px;
+        padding: 150px 90px 90px 90px;
+
+        h1{
+            font-size: 35px;
+            letter-spacing: 12px;
+        }
+        p{
+            font-size: 15px;
+            line-height: 28px;
+            letter-spacing: 2px;
+        }
+
+        button{
+            height:34px;
+            width: 180px;
+            font-size: 12px;
+        }
 
     }
     .cont-img{
