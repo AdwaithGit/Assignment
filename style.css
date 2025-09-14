@@ -238,21 +238,21 @@ body {
 
 @media(min-width :1441px){
     .container {
-            height: 900px;
+            height: 880px;
         }
 
         .cont-text {
             height: 900px;
-            padding: 180px 100px 100px 100px;
+            padding: 180px 90px 90px 90px;
 
             h1 {
-                font-size: 60px;
-                letter-spacing: 20px;
+                font-size: 50px;
+                letter-spacing: 16px;
             }
 
             p {
-                font-size: 28px;
-                line-height: 55px;
+                font-size: 24px;
+                line-height: 50px;
                 letter-spacing: 2px;
             }
 
