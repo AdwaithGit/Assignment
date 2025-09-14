@@ -194,6 +194,20 @@ body {
     }
 }
 
+@media(min-width :1025px){
+    .container{
+        height: 600px;
+    }
+    .cont-text{
+        height: 600px;
+        padding: 130px 60px 60px 60px;
+
+    }
+    .cont-img{
+        height: 600px;
+    }
+}
+
 
 /* ---------------------------------------------------------------------- */
 
@@ -336,5 +350,12 @@ body {
     .cont-2-text{
         height: 190px;
         width: 380px;
+    }
+}
+
+@media(min-width : 1025px)
+{
+    .container-two{
+        height: 600px;
     }
 }
