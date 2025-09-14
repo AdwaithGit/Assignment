@@ -197,15 +197,15 @@ body {
 
 @media(min-width :1025px){
     .container{
-        height: 600px;
+        height: 700px;
     }
     .cont-text{
-        height: 600px;
+        height: 700px;
         padding: 130px 60px 60px 60px;
 
     }
     .cont-img{
-        height: 600px;
+        height: 700px;
     }
 }
 
@@ -357,6 +357,6 @@ body {
 @media(min-width : 1025px)
 {
     .container-two{
-        height: 600px;
+        height: 700px;
     }
 }
